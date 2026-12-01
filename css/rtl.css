@@ -1,0 +1,403 @@
+body{
+    direction: rtl; font-family: 'Almarai', sans-serif;
+}
+.banner{
+    direction: ltr;
+}
+.mtTeam .mbRs ul li{
+    float: right;
+}
+footer .cpT .rtg p{
+    direction: ltr;
+}
+.banner .bnrCnt .bnrTt .ttl{
+    font-family: 'Almarai', sans-serif; font-weight: 700;
+}
+.banner .bnrCnt .bnrTt .ttl span{
+    font-family: 'Almarai', sans-serif; font-weight: 300; line-height: 62px;
+}
+.banner .bnrCtr .cgTl{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.banner .bnrCtr .cgbxs .snCtr span{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.ftr_projects h3, .mtTeam h2, .srvCnt h2, .spec h3, .services h2, .about .lft h2, .values h1{
+    font-family: 'Almarai', sans-serif; font-weight: 700; letter-spacing: 0px;
+}
+.values .vlbx .txB span{
+    font-family: 'Almarai', sans-serif; font-weight: 700; letter-spacing: 0px;
+}
+.values .vlbx .txB p{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+p, a, li, span{
+    font-family: 'Almarai', sans-serif;
+}
+.about .lft a{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.services .owl-carousel .ttl{
+    font-family: 'Almarai', sans-serif; font-weight: 700;
+}
+.services .owl-carousel .cnt{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.spec .snSp span{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.ftr_projects a.vwBtn{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+footer .fstT .lft .lgT{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+footer .fstT .lft .lgT span{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+footer .fstT .scdLt .tt{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.banner_inr .tBx h1{
+    font-family: 'Almarai', sans-serif; font-weight: 700;
+}
+.banner_inr .tBx ul li a{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.banner_inr .tBx ul li{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.tab_wrapper > ul li{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.abtCnt .ltG{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.mtTeam .mbRs ul li .dcn{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.mtTeam .mbRs ul li .dcn span{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.srvCnt .lft p{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.srvCnt .lft ul li{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.ftr_projects .lyr .bx .itm{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.services .owl-carousel .ttl{
+    text-align: right;
+}
+.services .owl-carousel .cnt{
+    text-align: right;
+}
+.cptS .ct{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.cptS .lstB .tl{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.cptS .lstB ul li .im a{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.cptS .lstB ul li .cnt{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+section.srvCnt.cpT .lft ul li{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.crSc .lft .bx ul li label{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.crSc .lft .bx ul li .flDsc{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.crSc .lft .bx ul li button.sub-button{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.cntDtl ul li .txB span{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.frmMp .lft h2{
+    font-family: 'Almarai', sans-serif; font-weight: 700;
+}
+.frmMp .lft button{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.srvCnt .sngCn .im .tt{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+.srvCnt .sngCn .cnt p{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.frmSc .frB ul li select{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.crSc .lft .bx ul li select{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.prjLt .tab_wrapper .content_wrapper .accordian_header{
+    font-family: 'Almarai', sans-serif; font-weight: 300;
+}
+.modal-box .frmSc .frB ul li button{
+    font-family: 'Almarai', sans-serif; font-weight: 500;
+}
+::-webkit-input-placeholder {   font-family: 'Almarai', sans-serif; font-weight: 300;}
+:-moz-placeholder {  font-family: 'Almarai', sans-serif; font-weight: 300;}
+::-moz-placeholder {  font-family: 'Almarai', sans-serif; font-weight: 300;}
+:-ms-input-placeholder {  font-family: 'Almarai', sans-serif; font-weight: 300;}
+header .logo{
+    float: right;
+}
+header .hdRgt{
+    float: left;
+}
+header .hdRgt .enQlg{
+    float: left;
+}
+header .hdRgt .enQlg .enQbt{
+    float: left; margin-right: 40px; margin-left: 0px;
+}
+header .hdRgt .enQlg .lgSw{
+    float: right;
+}
+.banner .bnrCnt{
+    direction: rtl;
+}
+.banner .bnrCtr{
+    direction: rtl; right: 0px;
+}
+.banner .wid{
+    position: relative;
+}
+.banner .bnrCnt .bnrTt::after{
+    left: inherit; right: 0px;
+}
+.values .vlbx{
+    direction: ltr;
+}
+.values h1::after{
+    right: 0px; left: inherit;
+}
+.about .lft{
+    float: right;
+}
+.about .rgt{
+    float: left; padding-left: 5px; padding-right: 75px;
+}
+.services .owl-carousel{
+    direction: ltr;
+}
+.about .lft h2::after{
+    right: 0px; left: inherit;
+}
+.services h2::after{
+    left: inherit; right: 0px;
+}
+.spec .owl-carousel{
+    direction: ltr;
+}
+.spec .owl-carousel .owl-nav{
+    left: 0px; right: inherit;
+}
+.ftr_projects a.vwBtn{
+    left: 0px; right: inherit;
+}
+footer .fstT .lft{
+    float: right;
+}
+footer .fstT .sclm{
+    float: left;
+}
+footer .fstT .scdLt .qlk{
+    float: right;
+}
+footer .fstT .scdLt .srv {
+    float: right;
+}
+footer .cpT .lft{
+    float: right;
+}
+footer .cpT .rtg{
+    float: left;
+}
+.mtTeam h2::after{
+    left: inherit; right: 0px;
+}
+.srvCnt h2::after{
+    left: inherit; right: 0px;
+}
+.srvCnt .lft {
+    float: right; padding-left: 54px; padding-right: 0px;
+}
+.srvCnt .lft ul li{
+    padding-right: 20px; padding-left: 0px;
+}
+.srvCnt .lft ul li::after{
+    left: inherit; right: 0px;
+}
+.srvCnt .sngCn{
+    float: right; padding-right: 0px; padding-left: 30px;
+}
+.cptS .lstB ul li{
+    float:right; padding-right: 0px; padding-left: 60px;
+}
+.clients ul li{
+    float: right;
+}
+.prjLt .pjBx .sngB {
+    float: right; padding-left: 25px; padding-right: 0px;
+}
+.crSc .lft{
+    float: right;
+}
+.crSc .lft .bx ul li{
+    float: right;
+}
+.cntDtl ul li{
+    float: right;
+}
+.cntDtl ul li .icB{
+    float: right;
+}
+.cntDtl ul li .txB{
+    padding-left: 0px; padding-right: 12px;
+}
+.frmMp .lft{
+    float: right;
+}
+.modal{
+    direction: ltr;
+}
+.values .vlbx .icB{
+    float: right;
+}
+.values .vlbx .txB{
+    direction: rtl; padding-right: 12px;
+}
+.values .owl-carousel .owl-item img {
+    display: inline-block;
+}
+.values .vlbx .icB{
+    text-align: right;
+}
+.banner .owl-nav{
+    right: inherit; left: 150px;
+}
+.mtTeam .mbRs ul li {
+    padding-right: 0px; padding-left: 34px;
+}
+.spec h3::after{
+    left: inherit; right: 0px;
+}
+.ftr_projects h3::after{
+    left: inherit; right: 0px;
+}
+
+@media screen and (min-width: 1201px){
+    .menu ul ul{
+        left: inherit; right: 0px; text-align: right;
+    }
+    .menu span.has-subnav{right: inherit; left: 8px;}
+    li.menu-dropdown-icon{
+        padding-left: 12px; padding-right: 0px;
+    }
+}
+
+@media only screen and (max-width:1580px){
+    .menu span.has-subnav{
+        left: 2px;
+    }
+    header .hdRgt .enQlg .enQbt {
+    margin-right: 26px;
+    }
+}
+
+@media only screen and (max-width:1380px){
+    .menu span.has-subnav {
+        left: -2px;
+    }
+}
+
+@media only screen and (max-width:1200px){
+    .menu li a{
+        text-align: right;
+    }
+    .menu span.has-subnav{
+        left: 1px; right: inherit;
+    }
+    header .hdRgt .enQlg{
+        float: right;
+    }
+    span.has-subnav{
+        color: transparent;
+    }
+    .ftr_projects a.vwBtn {
+        left: 15px;
+    }
+    .cntDtl ul li .txB {
+        width: 100%;
+    }
+    .frmMp .bx {
+        padding-right: 50px;
+    }   
+}
+
+@media only screen and (max-width:1024px){
+    .banner .owl-nav{
+        left: 15px;
+    }
+    .cptS .lstB ul li{
+        padding-left: 26px;
+    }
+}
+@media only screen and (max-width:874px){
+    .about .rgt{
+        padding-right: 0px;
+    }
+    .tab_wrapper .content_wrapper .accordian_header .arrow{
+        float: left;
+    }
+    .srvCnt .rgt{
+        text-align: right;
+    }
+    .frmMp .bx{
+        padding: 0px 20px;
+    }
+    .mtTeam .mbRs ul li{
+        float: right;
+    }
+}
+@media only screen and (max-width:767px){
+    .srvCnt .lft{
+        padding-left: 0px;
+    }
+    .cptS .lstB ul li {
+        padding-left: 13px;
+    }
+}
+@media only screen and (max-width:640px){
+    .mtTeam .mbRs ul li{
+        padding-left: 16px;
+    }
+}
+@media only screen and (max-width:480px){
+    header .hdRgt .menuD{
+        margin-left: 2px; margin-right: 6px;
+    }
+    header .hdRgt .enQlg .enQbt {
+        margin-right: 6px;
+    }
+    .mtTeam .mbRs ul li{
+        padding-left: 0px;
+    }
+    .cptS .lstB ul li{
+        padding-left: 0px;
+    }
+    .prjLt .pjBx .sngB{
+        padding-left: 0px;
+    }
+}
